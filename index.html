@@ -1,0 +1,183 @@
+<!DOCTYPE html><html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SDN Karawang Wetan IV</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+    body {
+      background: #f1f5f9;
+      color: #1f2933;
+    }
+    header {
+      background: linear-gradient(135deg, #2563eb, #1e40af);
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 1.1rem;
+      opacity: 0.9;
+    }
+    nav {
+      background: white;
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      padding: 15px 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    nav a {
+      text-decoration: none;
+      color: #2563eb;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      color: #1e40af;
+    }
+    .container {
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 0 20px;
+      display: grid;
+      gap: 30px;
+    }
+    .card {
+      background: white;
+      border-radius: 16px;
+      padding: 30px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+      transition: transform 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+    .card h2 {
+      color: #1e40af;
+      margin-bottom: 15px;
+    }
+    .card ul {
+      padding-left: 20px;
+    }
+    .card ul li {
+      margin-bottom: 8px;
+    }
+    .hero {
+      background: white;
+      border-radius: 20px;
+      padding: 40px;
+      display: grid;
+      gap: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+      text-align: center;
+    }
+    .hero h2 {
+      font-size: 2rem;
+      color: #1e40af;
+    }
+    .hero p {
+      font-size: 1.1rem;
+    }
+    footer {
+      background: #1e40af;
+      color: white;
+      text-align: center;
+      padding: 25px 15px;
+      margin-top: 60px;
+    }
+    @media (min-width: 768px) {
+      .container {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .hero {
+        grid-column: span 2;
+      }
+    }
+    .social {
+      margin-top: 15px;
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+    .social a {
+      padding: 10px 18px;
+      border-radius: 999px;
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+      transition: 0.3s;
+    }
+    .social a:hover {
+      opacity: 0.85;
+      transform: scale(1.05);
+    }
+    .ig { background: linear-gradient(45deg, #f58529, #dd2a7b, #8134af); }
+    .yt { background: #ff0000; }
+    .fb { background: #1877f2; }
+    .wa { background: #25d366; }</style>
+</head>
+<body>  <header>
+    <h1>SDN KARAWANG WETAN IV</h1>
+    <p>Website Resmi Sekolah Dasar Negeri Karawang Wetan IV</p>
+  </header>  <nav>
+    <a href="#beranda">Beranda</a>
+    <a href="#profil">Profil</a>
+    <a href="#visi">Visi & Misi</a>
+    <a href="#berita">Berita</a>
+    <a href="#kontak">Kontak</a>
+  </nav>  <section class="container">
+    <div class="hero" id="beranda">
+      <h2>Selamat Datang</h2>
+      <p>Selamat datang di website resmi <strong>SDN Karawang Wetan IV</strong>. Kami berkomitmen menciptakan pendidikan yang berkualitas, modern, dan berkarakter.</p>
+    </div><div class="card" id="profil">
+  <h2>Profil Sekolah</h2>
+  <p>SDN Karawang Wetan IV merupakan sekolah dasar negeri yang fokus pada pengembangan akademik dan karakter peserta didik dalam lingkungan yang aman dan nyaman.</p>
+</div>
+
+<div class="card" id="visi">
+  <h2>Visi & Misi</h2>
+  <p><strong>Visi:</strong> Mewujudkan peserta didik yang berprestasi, berakhlak mulia, dan peduli lingkungan.</p>
+  <p><strong>Misi:</strong></p>
+  <ul>
+    <li>Menyelenggarakan pembelajaran yang aktif dan kreatif</li>
+    <li>Mengembangkan karakter dan disiplin siswa</li>
+    <li>Menciptakan sekolah yang bersih, sehat, dan nyaman</li>
+  </ul>
+</div>
+
+<div class="card" id="berita">
+  <h2>Berita Sekolah</h2>
+  <p>Informasi dan kegiatan terbaru sekolah akan ditampilkan di sini.</p>
+</div>
+
+<div class="card" id="kontak">
+  <h2>Kontak & Media Sosial</h2>
+  <p><strong>Alamat:</strong> Karawang Wetan, Kabupaten Karawang</p>
+  <p><strong>Email:</strong> sdnkarawangwetan4@email.sch.id</p>
+  <div class="social">
+    <a href="#" class="ig">Instagram</a>
+    <a href="#" class="yt">YouTube</a>
+    <a href="#" class="fb">Facebook</a>
+    <a href="https://wa.me/6280000000000" target="_blank" class="wa">WhatsApp</a>
+  </div>
+</div>
+
+  </section>  <footer>
+    <p>&copy; 2026 SDN Karawang Wetan IV | Website Sekolah</p>
+  </footer></body>
+</html>
